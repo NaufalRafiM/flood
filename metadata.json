@@ -1,0 +1,6 @@
+{
+  "name": "KORSLET — Band Punk Jakarta",
+  "description": "Situs profil resmi band punk rock KORSLET. Dengarkan lagu, lihat galeri panggung, pesan merchandise, dan cek jadwal tur terbaru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
